@@ -1,7 +1,6 @@
-# IUMA · anteprima del sito
+# IUMA · sito pubblico
 
-Copia di prova del sito di IUMA, pubblicata su GitHub Pages:
-https://laqvila.github.io/iuma-anteprima/
-
-Contiene solo le pagine già compilate. Il sito definitivo andrà su iuma.eu.
-Le pagine non vengono indicizzate dai motori di ricerca.
+Pagine compilate del sito https://iuma.eu, pubblicate con GitHub Pages.
+Il codice sorgente sta in una repository privata; questa contiene solo il
+risultato della build. Non modificare i file a mano: si rigenerano con
+`scripts/make_live.py`.
